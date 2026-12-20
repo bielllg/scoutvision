@@ -163,6 +163,7 @@ export default function Shell({ children, searchItems, context }: {
         <button className="icon-button" type="button" aria-label="Buscar no Campo 90" aria-haspopup="dialog" onClick={openSearch}><Search size={19} /></button>
       </div>
       <main className="main-content" id="conteudo" tabIndex={-1}>
+        <a className="portfolio-return" href="https://portfolio-dados-livid.vercel.app/#abrir-campo-90"><span aria-hidden="true">←</span> Voltar ao portfólio</a>
         {children}
       </main>
       <dialog className="search-dialog" ref={searchDialog} aria-label="Busca global" onKeyDown={onSearchKeys}

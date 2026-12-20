@@ -279,3 +279,21 @@ dialog::backdrop { background: #080d10df; }
 @media (prefers-reduced-motion: reduce) {
   html[data-motion="system"], html[data-motion="system"] *, html[data-motion="system"] *::before, html[data-motion="system"] *::after { scroll-behavior: auto !important; animation: none !important; transition-duration: 0s !important; }
 }
+
+.portfolio-return {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-bottom: 12px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--text);
+  background: var(--surface);
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+.portfolio-return:hover { text-decoration: underline; }
+.portfolio-return:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
